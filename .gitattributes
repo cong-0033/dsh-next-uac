@@ -1,6 +1,8 @@
-* text=auto
-*.ps1 text eol=crlf
-*.cmd text eol=crlf
+# All hashed text files are stored and checked out with LF on every platform so
+# SHA256SUMS.txt verifies byte-for-byte on Windows CI and after a fresh clone.
+* text=auto eol=lf
+*.ps1 text eol=lf
+*.cmd text eol=lf
 *.exe binary
 *.dll binary
 *.png binary
