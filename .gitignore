@@ -1,0 +1,33 @@
+# dependencies and local build output
+node_modules/
+dist/
+artifacts/
+test-run*/
+*.partial
+*.part
+*.progress
+
+# signing material — never commit real or test private keys
+*.pfx
+*.p12
+*.pvk
+*.snk
+*.key
+*.pem
+*.jks
+*pfx-password*
+guard/keys/
+secrets/
+
+# local logs, editor and OS junk
+*.log.tmp
+*.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# local raw distribution archives are generated, not source
+DSH-Next-UAC-*-delivery.zip
+DSH-Next-UAC-*-delivery.zip.sha256
+release-assets/

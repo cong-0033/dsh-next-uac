@@ -1,0 +1,20 @@
+{
+  "schema": "dsh-trusted-update/v1",
+  "product": "DSH NEXT",
+  "channel": "next",
+  "installRoot": "<TEST_INSTALL_ROOT>",
+  "version": "2.0.31-next",
+  "artifactSha256": "168ac93ac2bca84e13e303fb751c1129bb286599ea9aff2b9d6625181ac0a1e3",
+  "artifactSize": 508455090,
+  "artifactUrl": "DSH-NEXT-2.0.31-next.zip",
+  "entryPoint": "DSH NEXT.exe",
+  "healthTimeoutSeconds": 60,
+  "abi": {
+    "node": "24.22.3",
+    "electron": "44.11.5",
+    "modules": {
+      "electron": "149",
+      "node": "137"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+2026-12-19T21:44:25.685Z [info] update-uac: startup health handoff=false [desktop] message
+2026-12-19T21:44:25.687Z [info] [electron] run.start {"version":"2.0.30-next","platform":"win32","electron":"44.11.5","node":"v24.22.3","safeMode":false,"dsh":"0.3.0-rc.3","elevated":true,"elevationType":"default"}
+2026-12-19T21:44:26.234Z [info] [desktop] shell-environment.resolved {"source":"process","fallbackReason":"windows","shell":null,"shellFailures":null,"recovered":null,"fallbackLocale":null,"shellMs":4,"systemProxyMs":475,"systemProxyConfiguration":"unknown"}
+2026-12-19T21:44:35.455Z [info] [desktop.backend] phase {"phase":"starting"}
+2026-12-19T21:44:35.470Z [info] [renderer] renderer.navigation {"cause":"open","initiator":"none"}
+2026-12-19T21:44:35.482Z [info] [desktop] host.start.start (36d95bf5-7058-42ac-a256-9b1fff74d00e) {"profile":"desktop","safeMode":false,"limit":120}
+2026-12-19T21:44:35.488Z [info] [host.process] spawn
+2026-12-19T21:44:35.706Z [info] [host] process.start {"profile":"desktop","node":"v24.22.3"}
+2026-12-19T21:44:35.740Z [info] dsh-desktop-next: outbound proxy = none (source: none; the system proxy resolver returned DIRECT for every probe) [host.stderr] output
+2026-12-19T21:44:37.326Z [info] watching [] [host.kernel.hmr] log {"hostTime":1797716677326,"hostSequence":1,"pluginId":"include:hmr"}
+2026-12-19T21:44:37.342Z [info] dsh web: http://127.0.0.1:62016/?token=**** [host.stdout] output
+2026-12-19T21:44:37.561Z [info] [host] process.ready
+2026-12-19T21:44:37.595Z [info] Slowest plugin loads: include:preset-standard (87 ms), include:preset-cordis (87 ms), include:preset-ptc (87 ms), include:preset-minimal (87 ms), include:preset-chat (87 ms), include:cua-windows (72 ms), include:agent-preset-registry:tool-todo (68 ms), include:agent-preset-registry:time-context (67 ms), include:agent-preset-registry:tool-goal (64 ms), include:agent-preset-registry:tool-fs-search (47 ms) [host.plugins] boot.summary {"pluginsLoaded":72,"slowestLoadMs":87,"observedMs":465}
+2026-12-19T21:44:37.595Z [info] [host.plugins] plugins.summary {"reason":"ready","entries":247,"enabled":216,"active":216,"failed":0,"notLoaded":0,"pending":0}
+2026-12-19T21:44:37.602Z [info] agent-bridge: local MeshCall Router listening at ws://127.0.0.1:62019 (HTTP http://127.0.0.1:62019/) [host.kernel.agents-anywhere-agent-bridge] log {"hostTime":1797716677602,"hostSequence":2,"pluginId":"include:agents-anywhere-agent-bridge"}
+2026-12-19T21:44:37.732Z [info] [desktop] host.start.complete (36d95bf5-7058-42ac-a256-9b1fff74d00e) {"profile":"desktop","safeMode":false,"limit":120,"durationMs":2250}
+2026-12-19T21:44:37.732Z [info] Host ready: desktop [desktop] message
+2026-12-19T21:44:37.732Z [info] [desktop.backend] phase {"phase":"ready"}
+2026-12-19T21:44:37.736Z [info] agent-bridge: ACP/AAP clients can start <USER_HOME>\.agents-anywhere\dsh-agent-bridge\bin\dsh-agent-bridge.cmd [host.kernel.agents-anywhere-agent-bridge] log {"hostTime":1797716677732,"hostSequence":3,"pluginId":"include:agents-anywhere-agent-bridge"}
+2026-12-19T21:44:37.742Z [info] agent-bridge: connector.delegated (external) [host.kernel.agents-anywhere-agent-bridge] log {"hostTime":1797716677742,"hostSequence":4,"pluginId":"include:agents-anywhere-agent-bridge"}
+2026-12-19T21:44:38.283Z [info] [renderer] renderer.ready {"cause":"open"}
+2026-12-19T21:44:59.727Z [info] update-uac: mode=silent_trusted (saved) agent=1.0.0 [desktop] message
+2026-12-19T21:48:26.064Z [info] update-uac: startup health handoff=false [desktop] message
+2026-12-19T21:48:26.066Z [warn] [electron] run.previous-unclean {"previousRunId":"666f3454-c972-4be5-8013-4046c3487473","previousStarted":"2026-12-19T21:44:25.686Z"}
+2026-12-19T21:48:26.066Z [info] [electron] run.start {"version":"2.0.30-next","platform":"win32","electron":"44.11.5","node":"v24.22.3","safeMode":false,"dsh":"0.3.0-rc.3","elevated":true,"elevationType":"default"}
+2026-12-19T21:48:26.167Z [info] [desktop.backend] phase {"phase":"starting"}
+2026-12-19T21:48:26.186Z [info] [renderer] renderer.navigation {"cause":"open","initiator":"none"}
+2026-12-19T21:48:26.618Z [info] [desktop] shell-environment.resolved {"source":"process","fallbackReason":"windows","shell":null,"shellFailures":null,"recovered":null,"fallbackLocale":null,"shellMs":5,"systemProxyMs":476,"systemProxyConfiguration":"unknown"}
+2026-12-19T21:48:26.627Z [info] [desktop] host.start.start (059c649f-0154-428f-a4ce-f2e63450c72e) {"profile":"desktop","safeMode":false,"limit":120}
+2026-12-19T21:48:26.633Z [info] [host.process] spawn
+2026-12-19T21:48:26.839Z [info] [host] process.start {"profile":"desktop","node":"v24.22.3"}
+2026-12-19T21:48:26.871Z [info] dsh-desktop-next: outbound proxy = none (source: none; the system proxy resolver returned DIRECT for every probe) [host.stderr] output
+2026-12-19T21:48:28.469Z [info] watching [] [host.kernel.hmr] log {"hostTime":1797716908468,"hostSequence":1,"pluginId":"include:hmr"}
+2026-12-19T21:48:28.480Z [info] dsh web: http://127.0.0.1:52290/?token=**** [host.stdout] output
+2026-12-19T21:48:28.707Z [info] [host] process.ready
+2026-12-19T21:48:28.740Z [info] Slowest plugin loads: include:preset-standard (88 ms), include:preset-cordis (88 ms), include:preset-ptc (88 ms), include:preset-minimal (88 ms), include:preset-chat (88 ms), include:cua-windows (71 ms), include:agent-preset-registry:time-context (67 ms), include:agent-preset-registry:tool-todo (66 ms), include:agent-preset-registry:tool-goal (63 ms), include:agent-preset-registry:tool-fs-search (47 ms) [host.plugins] boot.summary {"pluginsLoaded":72,"slowestLoadMs":88,"observedMs":475}
+2026-12-19T21:48:28.741Z [info] [host.plugins] plugins.summary {"reason":"ready","entries":247,"enabled":216,"active":216,"failed":0,"notLoaded":0,"pending":0}
+2026-12-19T21:48:28.748Z [info] agent-bridge: local MeshCall Router listening at ws://127.0.0.1:52293 (HTTP http://127.0.0.1:52293/) [host.kernel.agents-anywhere-agent-bridge] log {"hostTime":1797716908747,"hostSequence":2,"pluginId":"include:agents-anywhere-agent-bridge"}
+2026-12-19T21:48:28.754Z [info] [desktop] host.start.complete (059c649f-0154-428f-a4ce-f2e63450c72e) {"profile":"desktop","safeMode":false,"limit":120,"durationMs":2127}
+2026-12-19T21:48:28.754Z [info] Host ready: desktop [desktop] message
+2026-12-19T21:48:28.754Z [info] [desktop.backend] phase {"phase":"ready"}
+2026-12-19T21:48:28.880Z [info] agent-bridge: ACP/AAP clients can start <USER_HOME>\.agents-anywhere\dsh-agent-bridge\bin\dsh-agent-bridge.cmd [host.kernel.agents-anywhere-agent-bridge] log {"hostTime":1797716908879,"hostSequence":3,"pluginId":"include:agents-anywhere-agent-bridge"}
+2026-12-19T21:48:28.926Z [info] agent-bridge: connector.delegated (external) [host.kernel.agents-anywhere-agent-bridge] log {"hostTime":1797716908925,"hostSequence":4,"pluginId":"include:agents-anywhere-agent-bridge"}
+2026-12-19T21:48:29.380Z [info] [renderer] renderer.ready {"cause":"open"}
+2026-12-19T21:49:31.079Z [info] update-uac: submitted signed update 2.0.31-next sha256=168**** tx=5ef**** slot=A [desktop] message
+2026-12-19T21:49:31.080Z [info] update-uac: signed update accepted version=2.0.31-next slot=A tx=5ef****; awaiting health report [desktop] message
+2026-12-19T21:49:31.080Z [info] [electron] shutdown.start
+2026-12-19T21:49:31.086Z [info] [electron] updates.dispose.start (281b7549-d2b0-4ca7-b700-8f943b1c9c9a)
+2026-12-19T21:49:31.086Z [info] [electron] recovery.dispose.start (e4bdc9b7-1136-4804-854e-09cbf494f11f)
+2026-12-19T21:49:31.086Z [info] [electron] platform.dispose.start (781171d7-f354-47b7-ad42-eb71becf5e8e)
+2026-12-19T21:49:31.086Z [info] [electron] recovery.dispose.complete (e4bdc9b7-1136-4804-854e-09cbf494f11f) {"durationMs":0}
+2026-12-19T21:49:31.086Z [info] [desktop] backend.close.start (3547bd4b-aa90-457f-8da6-8571032ebd47)
+2026-12-19T21:49:31.086Z [info] [electron] updates.dispose.complete (281b7549-d2b0-4ca7-b700-8f943b1c9c9a) {"durationMs":0}
+2026-12-19T21:49:31.086Z [info] [desktop] lan.stop.start (1dcd25d3-b44d-432d-a14e-65ddf4892fb9)
+2026-12-19T21:49:31.086Z [info] [electron] platform.dispose.complete (781171d7-f354-47b7-ad42-eb71becf5e8e) {"durationMs":0}
+2026-12-19T21:49:31.086Z [info] [desktop] lan.stop.complete (1dcd25d3-b44d-432d-a14e-65ddf4892fb9) {"durationMs":0}
+2026-12-19T21:49:31.086Z [info] [desktop] host.stop.start (db011b03-c119-4f0c-88dc-32fdb885eee1)
+2026-12-19T21:49:31.086Z [info] [host.process] shutdown.request
+2026-12-19T21:49:31.087Z [info] [host] shutdown.start (99514f1f-1a40-4cb7-b4cb-7922a31f2880)
+2026-12-19T21:49:31.305Z [info] [host] shutdown.complete (99514f1f-1a40-4cb7-b4cb-7922a31f2880) {"durationMs":218}
+2026-12-19T21:49:31.327Z [info] [host.process] exit {"exitCode":0,"signal":null,"expected":true,"acknowledged":true}
+2026-12-19T21:49:31.328Z [info] [desktop] host.stop.complete (db011b03-c119-4f0c-88dc-32fdb885eee1) {"durationMs":242}
+2026-12-19T21:49:31.328Z [info] [desktop] backend.close.complete (3547bd4b-aa90-457f-8da6-8571032ebd47) {"durationMs":242}
+2026-12-19T21:49:31.328Z [info] [electron] installer.launch.start (d7f8ae1b-b733-4fe0-a960-9a7bd01cda77)
+2026-12-19T21:49:31.330Z [info] update-uac: started trusted launcher for version=2.0.31-next slot=A [desktop] message
+2026-12-19T21:49:31.330Z [info] [electron] installer.launch.complete (d7f8ae1b-b733-4fe0-a960-9a7bd01cda77) {"durationMs":2}
+2026-12-19T21:49:31.330Z [info] [electron] run.end {"pendingOperations":0}
+2026-12-19T21:49:31.874Z [info] update-uac: startup health handoff=true [desktop] message
+2026-12-19T21:49:31.876Z [info] [electron] run.start {"version":"2.0.31-next","platform":"win32","electron":"44.11.5","node":"v24.22.3","safeMode":false,"dsh":"0.3.0-rc.3","elevated":true,"elevationType":"default"}
+2026-12-19T21:49:31.978Z [info] [desktop.backend] phase {"phase":"starting"}
+2026-12-19T21:49:31.999Z [info] [renderer] renderer.navigation {"cause":"open","initiator":"none"}
+2026-12-19T21:49:32.442Z [info] [desktop] shell-environment.resolved {"source":"process","fallbackReason":"windows","shell":null,"shellFailures":null,"recovered":null,"fallbackLocale":null,"shellMs":5,"systemProxyMs":488,"systemProxyConfiguration":"unknown"}
+2026-12-19T21:49:32.452Z [info] [desktop] host.start.start (3d81baf2-b1db-4b2c-a7d5-33d86e5eeaf5) {"profile":"desktop","safeMode":false,"limit":120}
+2026-12-19T21:49:32.459Z [info] [host.process] spawn
+2026-12-19T21:49:32.656Z [info] [host] process.start {"profile":"desktop","node":"v24.22.3"}
+2026-12-19T21:49:32.689Z [info] dsh-desktop-next: outbound proxy = none (source: none; the system proxy resolver returned DIRECT for every probe) [host.stderr] output
+2026-12-19T21:49:34.157Z [info] watching [] [host.kernel.hmr] log {"hostTime":1797716974156,"hostSequence":1,"pluginId":"include:hmr"}
+2026-12-19T21:49:34.166Z [info] dsh web: http://127.0.0.1:54726/?token=**** [host.stdout] output
+2026-12-19T21:49:34.363Z [info] [host] process.ready
+2026-12-19T21:49:34.398Z [info] Slowest plugin loads: include:preset-standard (88 ms), include:preset-cordis (88 ms), include:preset-ptc (88 ms), include:preset-minimal (88 ms), include:preset-chat (88 ms), include:cua-windows (72 ms), include:agent-preset-registry:tool-todo (66 ms), include:agent-preset-registry:time-context (66 ms), include:agent-preset-registry:tool-goal (63 ms), include:remote-connection (46 ms) [host.plugins] boot.summary {"pluginsLoaded":72,"slowestLoadMs":88,"observedMs":448}
+2026-12-19T21:49:34.399Z [info] [host.plugins] plugins.summary {"reason":"ready","entries":247,"enabled":216,"active":216,"failed":0,"notLoaded":0,"pending":0}
+2026-12-19T21:49:34.406Z [info] agent-bridge: local MeshCall Router listening at ws://127.0.0.1:54729 (HTTP http://127.0.0.1:54729/) [host.kernel.agents-anywhere-agent-bridge] log {"hostTime":1797716974406,"hostSequence":2,"pluginId":"include:agents-anywhere-agent-bridge"}
+2026-12-19T21:49:34.412Z [info] [desktop] host.start.complete (3d81baf2-b1db-4b2c-a7d5-33d86e5eeaf5) {"profile":"desktop","safeMode":false,"limit":120,"durationMs":1960}
+2026-12-19T21:49:34.413Z [info] Host ready: desktop [desktop] message
+2026-12-19T21:49:34.413Z [info] [desktop.backend] phase {"phase":"ready"}
+2026-12-19T21:49:34.469Z [info] update-uac: sending startup health report for tx=5ef… [desktop] message
+2026-12-19T21:49:34.589Z [info] agent-bridge: ACP/AAP clients can start <USER_HOME>\.agents-anywhere\dsh-agent-bridge\bin\dsh-agent-bridge.cmd [host.kernel.agents-anywhere-agent-bridge] log {"hostTime":1797716974589,"hostSequence":3,"pluginId":"include:agents-anywhere-agent-bridge"}
+2026-12-19T21:49:34.596Z [info] agent-bridge: connector.delegated (external) [host.kernel.agents-anywhere-agent-bridge] log {"hostTime":1797716974596,"hostSequence":4,"pluginId":"include:agents-anywhere-agent-bridge"}
+2026-12-19T21:49:35.619Z [info] update-uac: startup health report accepted [desktop] message
+2026-12-19T21:49:36.126Z [info] [renderer] renderer.ready {"cause":"open"}
+2026-12-19T21:50:56.546Z [info] update-uac: mode=ordinary_uac (saved) [desktop] message

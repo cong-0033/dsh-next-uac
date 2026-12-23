@@ -1,0 +1,7 @@
+﻿{
+    "EnableLUA":  0,
+    "ConsentPromptBehaviorAdmin":  0,
+    "PromptOnSecureDesktop":  0,
+    "observedUtc":  "2026-12-19T21:51:50.8591401Z",
+    "note":  "Host was already UAC-disabled before task; this task did not change these registry values."
+}

@@ -1,0 +1,54 @@
+name: public-verification
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Integrity manifest, JSON/PNG/PE and evidence checks
+        shell: pwsh
+        run: ./scripts/verify.ps1
+
+      - name: Public safety scan (keys, tokens, local paths, SIDs)
+        shell: pwsh
+        run: node ./scripts/check-public-safety.mjs
+
+      - name: JavaScript syntax checks
+        shell: pwsh
+        run: |
+          $files = @('source/lib/update-uac.cjs','source/tools/build-asar.cjs','scripts/check-public-safety.mjs','scripts/make-integrity.mjs','tests/update-uac-manager.test.cjs','tests/trusted-update-client.test.cjs','tests/submit-timeout.test.cjs','tests/guard-harness.mjs','tests/launcher-harness.mjs')
+          foreach ($file in $files) { node --check $file; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE } }
+
+      - name: Rebuild native components from source into ignored dist directory
+        shell: pwsh
+        run: ./scripts/build-guard.ps1
+
+      - name: Verify source-built executables are real PE files
+        shell: pwsh
+        run: |
+          foreach ($name in @('DshUpdateGuard.exe','DshUpdateLauncher.exe','ReleaseSigner.exe')) {
+            $p = Join-Path 'dist/bin' $name
+            if (-not (Test-Path -LiteralPath $p)) { throw "missing build output $name" }
+            $b = [IO.File]::ReadAllBytes($p)
+            if ($b[0] -ne 0x4d -or $b[1] -ne 0x5a) { throw "invalid PE: $name" }
+            Write-Output "PE OK: $name ($($b.Length) bytes)"
+          }

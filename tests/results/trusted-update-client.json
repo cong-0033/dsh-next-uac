@@ -1,0 +1,43 @@
+{
+  "suite": "trusted-update-client",
+  "passed": 9,
+  "failed": 0,
+  "results": [
+    {
+      "name": "missing feed is unavailable, never a public fallback",
+      "ok": true
+    },
+    {
+      "name": "rejects non-HTTPS remote transports, credentials, and file unless explicitly enabled",
+      "ok": true
+    },
+    {
+      "name": "reads and validates a signed offer and compares versions with SemVer precedence",
+      "ok": true
+    },
+    {
+      "name": "rejects empty or malformed manifest signatures",
+      "ok": true
+    },
+    {
+      "name": "rejects invalid manifests, wrong channel, missing/unsafe artifact URL",
+      "ok": true
+    },
+    {
+      "name": "downloads a bounded artifact, verifies SHA256 and size, and reports progress",
+      "ok": true
+    },
+    {
+      "name": "tampered artifact is rejected and no partial or final file is retained",
+      "ok": true
+    },
+    {
+      "name": "wrong artifact size is rejected before use",
+      "ok": true
+    },
+    {
+      "name": "HTTPS/loopback fetch disables redirects and enforces content-length bound",
+      "ok": true
+    }
+  ]
+}

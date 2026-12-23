@@ -1,0 +1,23 @@
+cleanup started
+[2026-12-20T05:52:20.7134586+08:00] stopping only processes whose executable is under the isolated <TEST_INSTALL_ROOT> tree
+[2026-12-20T05:52:20.8753288+08:00] stop pid=14980 <TEST_INSTALL_ROOT>\DSH NEXT.exe
+[2026-12-20T05:52:20.8850083+08:00] stop pid=5208 <TEST_INSTALL_ROOT>\DSH NEXT.exe
+[2026-12-20T05:52:20.8891390+08:00] stop pid=13676 <TEST_INSTALL_ROOT>\DSH NEXT.exe
+[2026-12-20T05:52:20.8940881+08:00] stop pid=13680 <TEST_INSTALL_ROOT>\DSH NEXT.exe
+[2026-12-20T05:52:20.9009941+08:00] stop pid=15660 <TEST_INSTALL_ROOT>\slots\A\DSH NEXT.exe
+[2026-12-20T05:52:20.9049467+08:00] stop pid=15712 <TEST_INSTALL_ROOT>\slots\A\DSH NEXT.exe
+[2026-12-20T05:52:20.9094094+08:00] stop pid=1880 <TEST_INSTALL_ROOT>\slots\A\DSH NEXT.exe
+[2026-12-20T05:52:20.9148784+08:00] stop pid=15484 <TEST_INSTALL_ROOT>\slots\A\DSH NEXT.exe
+[2026-12-20T05:52:20.9178615+08:00] stop pid=15996 <TEST_INSTALL_ROOT>\slots\A\DSH NEXT.exe
+[2026-12-20T05:52:20.9219560+08:00] stop pid=14740 <TEST_INSTALL_ROOT>\slots\A\DSH NEXT.exe
+[2026-12-20T05:52:20.9260176+08:00] stop pid=11252 <TEST_INSTALL_ROOT>\slots\A\resources\app.asar.unpacked\node_modules\meshcall-router-win32-x64\bin\meshcall-router.exe
+[2026-12-20T05:52:20.9290353+08:00] stop pid=14216 <TEST_INSTALL_ROOT>\slots\A\DSH NEXT.exe
+[2026-12-20T05:52:20.9327991+08:00] stop pid=15264 <TEST_INSTALL_ROOT>\slots\A\resources\app.asar.unpacked\node_modules\@deepseek-ai\dsh-cua-windows\native\bin\win-x64\dsh-cua-windows.exe
+[2026-12-20T05:52:23.9585173+08:00] sc stop DSHUpdateGuard
+[2026-12-20T05:52:26.9664097+08:00] sc delete DSHUpdateGuard
+[2026-12-20T05:52:26.9714755+08:00] sc: [SC] DeleteService 成功
+[2026-12-20T05:52:28.9872304+08:00] removed C:\Program Files\DSH NEXT Update Guard
+[2026-12-20T05:52:28.9892740+08:00] removed C:\ProgramData\DSHUpdateGuard
+[2026-12-20T05:52:29.0427875+08:00] isolated processes remaining=0
+[2026-12-20T05:52:29.0667305+08:00] service present after cleanup=False
+[2026-12-20T05:52:29.0677328+08:00] CLEANUP_DONE

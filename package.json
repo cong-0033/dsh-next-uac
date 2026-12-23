@@ -1,0 +1,15 @@
+{
+  "name": "dsh-next-uac-preview",
+  "private": true,
+  "version": "2.0.31-next",
+  "description": "Experimental DSH NEXT per-update UAC preference and restricted trusted update agent",
+  "license": "MIT",
+  "scripts": {
+    "verify": "node scripts/check-public-safety.mjs",
+    "check-syntax": "node --check source/lib/update-uac.cjs && node --check source/tools/build-asar.cjs",
+    "integrity": "node scripts/make-integrity.mjs"
+  },
+  "devDependencies": {
+    "@electron/asar": "3.4.1"
+  }
+}

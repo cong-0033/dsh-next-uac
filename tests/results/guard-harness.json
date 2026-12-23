@@ -1,0 +1,169 @@
+{
+  "ok": true,
+  "checks": 39,
+  "checksPassed": [
+    {
+      "name": "guard console starts with protected named pipe",
+      "ok": true
+    },
+    {
+      "name": "status reports registered and ordinary mode by default",
+      "ok": true
+    },
+    {
+      "name": "copied client executable (same SID, wrong path/hash) rejected",
+      "ok": true
+    },
+    {
+      "name": "unauthorized caller rejection is logged with observed path",
+      "ok": true
+    },
+    {
+      "name": "silent submit rejected while toggle is in ordinary-UAC mode",
+      "ok": true
+    },
+    {
+      "name": "disabled-mode rejection logged",
+      "ok": true
+    },
+    {
+      "name": "set-mode enables restricted silent channel and logs mode",
+      "ok": true
+    },
+    {
+      "name": "toggle can restore ordinary mode",
+      "ok": true
+    },
+    {
+      "name": "silent channel can be enabled again",
+      "ok": true
+    },
+    {
+      "name": "valid signed v2.0.30 accepted and awaits health",
+      "ok": true
+    },
+    {
+      "name": "atomic current pointer selects slot A with version 2.0.30",
+      "ok": true
+    },
+    {
+      "name": "extracted payload and staged artifact exist in slot A",
+      "ok": true
+    },
+    {
+      "name": "update audit has mode/caller/signature/SHA256/preflight/switch",
+      "ok": true
+    },
+    {
+      "name": "health-ok commits v2.0.30 and clears pending",
+      "ok": true
+    },
+    {
+      "name": "valid v2.0.31 switches to inactive slot B while preserving A",
+      "ok": true
+    },
+    {
+      "name": "health-fail rolls pointer back to previous stable slot A / v2.0.30",
+      "ok": true
+    },
+    {
+      "name": "rollback is logged with target and restored details",
+      "ok": true
+    },
+    {
+      "name": "previous slot A remains intact after rollback",
+      "ok": true
+    },
+    {
+      "name": "rejected slot B is removed only after the stable pointer is restored",
+      "ok": true
+    },
+    {
+      "name": "replayed/older signed update rejected before artifact transfer",
+      "ok": true
+    },
+    {
+      "name": "invalid health token rejected",
+      "ok": true
+    },
+    {
+      "name": "incompatible native ABI rejected by preflight before artifact or switch",
+      "ok": true
+    },
+    {
+      "name": "failed ABI preflight is logged",
+      "ok": true
+    },
+    {
+      "name": "incompatible host ABI rejected by preflight",
+      "ok": true
+    },
+    {
+      "name": "artifact SHA256 mismatch rejected after transfer",
+      "ok": true
+    },
+    {
+      "name": "SHA256 mismatch keeps current stable version and logs both expected/actual",
+      "ok": true
+    },
+    {
+      "name": "rejected artifact does not create a pending transaction",
+      "ok": true
+    },
+    {
+      "name": "forged/tampered manifest signature rejected",
+      "ok": true
+    },
+    {
+      "name": "forged signature rejection logged",
+      "ok": true
+    },
+    {
+      "name": "v2.0.32 staged to slot B awaiting health",
+      "ok": true
+    },
+    {
+      "name": "mode can be toggled back to ordinary UAC while a transaction is waiting for health",
+      "ok": true
+    },
+    {
+      "name": "monitor auto-rolls back to stable A / v2.0.30 after health deadline",
+      "ok": true
+    },
+    {
+      "name": "timeout rollback logged with the actual ordinary-UAC mode",
+      "ok": true
+    },
+    {
+      "name": "timeout cleanup removed the rejected slot B and preserved A",
+      "ok": true
+    },
+    {
+      "name": "silent mode can be re-enabled after a timeout rollback",
+      "ok": true
+    },
+    {
+      "name": "valid retry after rollback is accepted",
+      "ok": true
+    },
+    {
+      "name": "retried v2.0.32 commits after health-ok",
+      "ok": true
+    },
+    {
+      "name": "audit contains update lifecycle operations",
+      "ok": true
+    },
+    {
+      "name": "every audit record has UTC timestamp, result and operation",
+      "ok": true
+    }
+  ],
+  "pointer": {
+    "schema": "dsh-update-guard-current/v1",
+    "slot": "B",
+    "version": "2.0.32",
+    "activatedUtc": "2026-12-19T20:18:32.5149225Z"
+  },
+  "logs": 51
+}
