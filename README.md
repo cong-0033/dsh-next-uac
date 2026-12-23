@@ -2,6 +2,8 @@
 
 [中文](#中文) · [English](#english) · [Security](SECURITY.md) · [Acceptance report](docs/acceptance-report.zh-CN.md) · [Upstream proposal](docs/upstream-proposal.md)
 
+**Published / 已发布：** [GitHub repository `cong-0033/dsh-next-uac`](https://github.com/cong-0033/dsh-next-uac) · [prerelease `v2.0.31-next`](https://github.com/cong-0033/dsh-next-uac/releases/tag/v2.0.31-next) · [upstream architecture issue #1974](https://github.com/anywhere-labs/dsh-desktop/issues/1974) · [Actions](https://github.com/cong-0033/dsh-next-uac/actions)
+
 > [!CAUTION]
 > **This is a local-test-signed security-architecture preview, not an official DSH or DSH Desktop release, not a production installer, and not a marketplace plugin.**
 >
@@ -39,7 +41,14 @@ DSH NEXT 设置 → 桌面设置 → 应用更新中的“更新时弹出 UAC �
 1. 所有签名材料都是本地测试证书，私钥和密码文件不在仓库／发布包内。正式发布必须由上游 DSH Desktop 项目维护者在其受保护的发布流水线中签名。
 2. 测试宿主的全局 UAC 原本关闭；没有在此宿主机上实际看到普通更新触发 UAC 安全桌面，也没有在开启 UAC 的干净机器上完成首次授权或外部程序被 UAC/NTFS 拦截的演示。
 3. 原装运行中的 DSH 没有被替换。仓库提供的是补丁源码、保真打包工具、独立代理／启动器和验证证据，不是可直接双击安装的官方更新包。
-4. 上游接受与生产集成尚未发生。本补丁修改了 Electron 主进程、渲染层、更新器并新增本机高权限代理，**不是标准 DSH 插件格式**；拟提交给实际发布该客户端的社区项目 [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)（包内旧仓库地址 `anywhere-labs/deepseek-harness-desktop` 会重定向到它；该项目自述并非 DeepSeek 官方产品）走安全架构 Proposal／Issue／PR 评审，而不会伪装成 `awesome-dsh-plugin` 列表中的普通插件。提交稿在 [docs/upstream-proposal.md](docs/upstream-proposal.md)。
+4. 上游接受与生产集成尚未发生。本补丁修改了 Electron 主进程、渲染层、更新器并新增本机高权限代理，**不是标准 DSH 插件格式**；已作为安全架构提案提交给实际发布该客户端的社区项目 [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) 的 [Issue #1974](https://github.com/anywhere-labs/dsh-desktop/issues/1974)（包内旧仓库地址 `anywhere-labs/deepseek-harness-desktop` 会重定向到它；该项目自述并非 DeepSeek 官方产品），等待维护者评审，而不会伪装成 `awesome-dsh-plugin` 列表中的普通插件。提交稿在 [docs/upstream-proposal.md](docs/upstream-proposal.md)。
+
+### 公开发布与验证入口
+
+- GitHub 仓库（公开）：<https://github.com/cong-0033/dsh-next-uac>
+- 实验性预发布 `v2.0.31-next`（包含公开 ZIP、同名 `.sha256` 与 `STATUS.md`）：<https://github.com/cong-0033/dsh-next-uac/releases/tag/v2.0.31-next>
+- 上游安全架构 Issue #1974（OPEN）：<https://github.com/anywhere-labs/dsh-desktop/issues/1974>
+- GitHub Actions 工作流 `public-verification`：<https://github.com/cong-0033/dsh-next-uac/actions>。Windows runner 上的验证包含完整性清单、安全扫描、JS 语法检查、C# 源码重建及 PE 检查；远端状态以 Actions 页面为准。
 
 ### 仓库结构
 
@@ -53,7 +62,7 @@ DSH NEXT 设置 → 桌面设置 → 应用更新中的“更新时弹出 UAC �
 | `tests/` | 原有测试驱动源码与脱敏结果摘要；测试私钥不在仓库中，部分测试是历史驱动，运行前需自备测试证书与夹具。 |
 | `evidence/` | 审计日志、状态快照、签名清单的**脱敏派生件**及 6 张 UI 截图。 |
 | `scripts/` | 可运行的公开仓库完整性／安全检查、构建代理与打包脚本。 |
-| `docs/` | 验收报告、威胁模型、上游安全架构 Proposal 草稿、发布清单。 |
+| `docs/` | 验收报告、威胁模型、已提交的上游安全架构 Proposal、发布清单。 |
 
 ### 本地验证
 
@@ -96,7 +105,14 @@ However:
 - All signatures are from a **local test certificate**. No production private key, password, token, or signing secret is included. Production signing must be done by the upstream DSH Desktop release pipeline under maintainer control, not by asking maintainers to sign this test zip.
 - The test host had UAC disabled before the work started. The real Windows prompt, first-time agent registration on a UAC-enabled clean host, and OS blocking of unrelated programs have **not** been demonstrated here. Global UAC was not changed.
 - The live original DSH installation was left untouched. This repository is a reviewable prototype and reproducible evidence bundle, not an official installer or marketplace plugin.
-- It modifies the Electron main process, renderer and updater and adds a privileged Windows service and launcher. That is outside the normal DSH plugin API. The intended upstream path is a security-architecture proposal/issue/PR to the community-maintained DSH Desktop project at [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) asking its maintainers to review and, if accepted, integrate the design under their own production signing and release process. This repository is not affiliated with or endorsed by DeepSeek or that project.
+- It modifies the Electron main process, renderer and updater and adds a privileged Windows service and launcher. That is outside the normal DSH plugin API. It was submitted as a security-architecture issue, [#1974](https://github.com/anywhere-labs/dsh-desktop/issues/1974), to the community-maintained DSH Desktop project at [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop), asking its maintainers to review and, if accepted, integrate the design under their own production signing and release process. This repository is not affiliated with or endorsed by DeepSeek or that project.
+
+### Public release and verification links
+
+- Public repository: <https://github.com/cong-0033/dsh-next-uac>
+- Experimental prerelease `v2.0.31-next` (public ZIP, `.sha256` sidecar and `STATUS.md`): <https://github.com/cong-0033/dsh-next-uac/releases/tag/v2.0.31-next>
+- Submitted upstream architecture issue #1974 (OPEN): <https://github.com/anywhere-labs/dsh-desktop/issues/1974>
+- The `public-verification` GitHub Actions workflow runs manifest verification, the public-safety scan, JavaScript syntax checks, a C# source rebuild and PE checks on a Windows runner: <https://github.com/cong-0033/dsh-next-uac/actions>. The Actions page is authoritative for live status.
 
 ### Repository layout and tools
 

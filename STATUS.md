@@ -1,6 +1,6 @@
 # Release status — DSH NEXT per-update UAC toggle `2.0.31-next`
 
-**状态：实验性安全架构预览，仅本地测试签名。不是 DSH／DSH Desktop 官方发布物，不是生产安装器，也不是标准 DSH 插件。拟提交对象为社区维护的 [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)，并非 DeepSeek 官方项目。**
+**状态：实验性安全架构预览，仅本地测试签名。不是 DSH／DSH Desktop 官方发布物，不是生产安装器，也不是标准 DSH 插件。已作为公开架构提案提交给社区维护的 [anywhere-labs/dsh-desktop issue #1974](https://github.com/anywhere-labs/dsh-desktop/issues/1974)，等待维护者评审；该上游项目并非 DeepSeek 官方项目。**
 
 本文件随 GitHub Release 一起发布。它将 [中文验收报告](docs/acceptance-report.zh-CN.md)、[English acceptance report](docs/acceptance-report.en.md)、[证据索引](evidence/README.md)、[威胁模型](docs/threat-model.md) 和 [上游 Proposal](docs/upstream-proposal.md) 汇总为一份可审阅状态说明。
 
@@ -24,12 +24,21 @@
 
 - 本仓库 `SHA256SUMS.txt` 列出除自身外纳入公共快照的每个文件。`scripts/verify.ps1` 核对文件清单、摘要、JSON、PNG 头、PE 头和审计关键记录。
 - `scripts/check-public-safety.mjs` 扫描私钥标记、常见明文令牌、本机绝对路径和真实账户 SID。它只做静态发布卫生检查，不能证明不存在未知凭据。
-- GitHub Release 同时上传 `dsh-next-uac-2.0.31-next-public.zip`、同名 `.sha256` 和本 `STATUS.md`。请以发布侧车的 SHA256 为准，不把旧私有原包的 `662f…` 当公开发布哈希。
-- CI 验证公共包完整性、静态安全扫描、JavaScript 语法和 C# 源码重建。CI 不上传私钥、不运行需测试证书/管理员令牌的完整 E2E，也不代替上游发布签名。
+- GitHub Release 同时上传 `dsh-next-uac-2.0.31-next-public.zip`、同名 `.sha256` 和本 `STATUS.md`。请以发布侧 SHA256 与 `SHA256SUMS.txt` 为准，不把旧私有原包的 `662f…` 当公开发布哈希。
+- GitHub Actions 的 `public-verification` 工作流在 Windows runner 上验证公共包完整性、静态安全扫描、JavaScript 语法和 C# 源码重建。CI 不上传私钥、不运行需测试证书/管理员令牌的完整 E2E，也不代替上游发布签名。
+
+## 公开发布入口（2026-12-24）
+
+- 公开仓库（PUBLIC，默认分支 `main`）：<https://github.com/cong-0033/dsh-next-uac>
+- 实验性预发布 `v2.0.31-next`（标记为 prerelease）：<https://github.com/cong-0033/dsh-next-uac/releases/tag/v2.0.31-next>
+- 上游安全架构提案 Issue #1974（OPEN，等待维护者）：<https://github.com/anywhere-labs/dsh-desktop/issues/1974>
+- CI 运行记录：<https://github.com/cong-0033/dsh-next-uac/actions>。公开后的 Windows 工作流已通过；后续文档提交的运行和审批状态以该页面为准。
+
+发布账户与签名是两件事：仓库由贡献者账户公开发布；本产物的更新清单和 ZIP 仍只使用**本地测试证书**，未请上游维护者为其签名，也未进入任何官方发布渠道。
 
 ## 仍需人工或上游维护者处理
 
 - 维护者在启用 UAC 的干净 Windows 上手动确认首次代理注册并完成普通弹窗、后续静默更新、关闭恢复，以及无关程序仍被 UAC/NTFS 拦截的真实验收。
 - DSH Desktop 维护者复核威胁模型、服务最低权限（本地原型为 LocalSystem）、安装器/更新根绑定、密钥轮换与回滚保护，并决定是否吸收。
 - 上游在自己的发布流水线中实现生产签名、证书固定/轮换、安装卸载及兼容性策略。请求的是复核与正式集成，不是请维护者给该实验 ZIP 签名。
-- GitHub 仓库发布、认证、tag/Release、CI 结果和上游 Issue/PR 的实时状态以仓库页面为准；本地准备不会伪造远端链接或 CI 通过状态。
+- 上游 Issue 的维护者回复、标签、是否接受或转为 PR，以及后续 CI 结果，以对应的 GitHub 页面实时状态为准。

@@ -16,8 +16,14 @@
 - Audit records for update mode, caller, signature/hash/preflight, switch,
   health and rollback; guard harness, launcher harness, settings-manager,
   signed-feed, delayed-ack and ACL regression evidence.
-- Public repository documentation, a threat model, an upstream security
-  proposal draft, verification scripts and a sanitized release bundle.
+- Public repository documentation, a threat model, a submitted upstream security
+  proposal, verification scripts and a sanitized release bundle.
+- Public GitHub repository `cong-0033/dsh-next-uac`, experimental prerelease
+  `v2.0.31-next`, and upstream architecture issue
+  [#1974](https://github.com/anywhere-labs/dsh-desktop/issues/1974).
+- Windows GitHub Actions verification rebuilds the native components from C#
+  source and checks the archive, evidence, syntax, PE outputs and public
+  hygiene.
 
 ### Fixed during isolated E2E
 

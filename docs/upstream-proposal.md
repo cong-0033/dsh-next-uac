@@ -1,8 +1,10 @@
-# Upstream proposal draft — DSH NEXT per-update UAC preference with restricted trusted-update agent
+# Upstream proposal — DSH NEXT per-update UAC preference with restricted trusted-update agent
 
 > **Target:** [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) (default branch `master`; the repository name is a community-maintained, non-DeepSeek-official desktop client for DSH). GitHub redirects the package metadata's former `anywhere-labs/deepseek-harness-desktop` name here. At preparation time the project exposed public Issues with bug-report and feature-request forms, and no separate repository `SECURITY.md`; this proposal is therefore prepared as an architecture/security feature proposal and must not include exploit details or any credential. If maintainers provide a private channel, use it for sensitive follow-up.
 >
-> **Status:** prepared by an independent contributor; not yet submitted.
+> **Status:** submitted by an independent contributor as [anywhere-labs/dsh-desktop issue #1974](https://github.com/anywhere-labs/dsh-desktop/issues/1974) on 2026-12-24 (Asia/Shanghai); open and awaiting maintainer triage. No acceptance or production integration is implied.
+>
+> **Public prototype:** [cong-0033/dsh-next-uac](https://github.com/cong-0033/dsh-next-uac) · [experimental prerelease v2.0.31-next](https://github.com/cong-0033/dsh-next-uac/releases/tag/v2.0.31-next).
 > **Request to maintainers:** security-architecture review and, only if the design is accepted, integration through the upstream production signing and release pipeline. Please do **not** sign the experimental local-test bundle with a production key.
 
 ## Summary
